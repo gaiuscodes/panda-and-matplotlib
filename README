@@ -1,0 +1,21 @@
+Project: Iris Dataset Analysis
+Author: Timothy Gaius
+Tools: Python, Pandas, Matplotlib, scikit-learn
+
+Summary:
+This project analyzes the Iris flower dataset using Python.
+It demonstrates data loading, cleaning, statistical analysis,
+and visualizations.
+
+Key Findings:
+
+- Iris Setosa has smallest petals.
+- Iris Virginica has the largest petal and sepal dimensions.
+- Iris Versicolor sits between the two.
+
+Visualizations:
+
+1. Line chart (trend)
+2. Bar chart (average petal length per species)
+3. Histogram (sepal width)
+4. Scatter plot (sepal vs petal length)
